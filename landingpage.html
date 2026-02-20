@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Landing Page</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#ffffff;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    z-index:1000;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:700;
+    color:#2c5364;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    margin-left:25px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00c6ff;
+}
+
+.hero{
+    padding:140px 8% 100px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    max-width:500px;
+    animation:fadeUp 1s ease;
+}
+
+.hero-text h1{
+    font-size:42px;
+    margin-bottom:20px;
+    color:#2c5364;
+}
+
+.hero-text p{
+    margin-bottom:25px;
+    opacity:0.8;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    background:#00c6ff;
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#2c5364;
+}
+
+.hero img{
+    width:420px;
+    max-width:100%;
+    animation:fadeUp 1.2s ease;
+}
+
+.features{
+    padding:100px 8%;
+    text-align:center;
+    background:#ffffff;
+}
+
+.features h2{
+    font-size:32px;
+    margin-bottom:50px;
+}
+
+.feature-box{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.feature{
+    background:#f4f7fb;
+    padding:30px;
+    width:280px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.feature:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.showcase{
+    padding:100px 8%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    background:#f4f7fb;
+}
+
+.showcase img{
+    width:400px;
+    max-width:100%;
+}
+
+.showcase-text{
+    max-width:500px;
+}
+
+.testimonials{
+    padding:100px 8%;
+    text-align:center;
+    background:#ffffff;
+}
+
+.testimonial-box{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.testimonial{
+    width:280px;
+    background:#f4f7fb;
+    padding:25px;
+    border-radius:12px;
+    font-size:14px;
+}
+
+.cta{
+    padding:80px 8%;
+    text-align:center;
+    background:#2c5364;
+    color:#fff;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    color:#fff;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:768px){
+    .hero, .showcase{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero img{
+        margin-top:40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">TechProduct</div>
+    <nav>
+        <a href="#features">Features</a>
+        <a href="#showcase">Product</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Build Smarter Websites Faster</h1>
+        <p>
+            Our modern solution helps developers create clean,
+            responsive and high-performance websites easily.
+        </p>
+        <a href="#" class="btn">Get Started</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="Product">
+</section>
+
+<section id="features" class="features">
+    <h2>Powerful Features</h2>
+    <div class="feature-box">
+        <div class="feature">
+            <h3>Responsive Design</h3>
+            <p>Optimized layout for all devices and screen sizes.</p>
+        </div>
+        <div class="feature">
+            <h3>Fast Performance</h3>
+            <p>Lightweight and optimized structure for speed.</p>
+        </div>
+        <div class="feature">
+            <h3>Modern UI</h3>
+            <p>Clean design with balanced spacing and colors.</p>
+        </div>
+    </div>
+</section>
+
+<section id="showcase" class="showcase">
+    <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" alt="">
+    <div class="showcase-text">
+        <h2>Designed for Developers</h2>
+        <p>
+            Simple structure, clean code, and modern styling
+            make this landing page ideal for product promotion.
+        </p>
+        <a href="#" class="btn">Learn More</a>
+    </div>
+</section>
+
+<section id="testimonials" class="testimonials">
+    <h2>What Users Say</h2>
+    <div class="testimonial-box">
+        <div class="testimonial">
+            “This template helped me launch my product quickly!”
+        </div>
+        <div class="testimonial">
+            “Clean design and very easy to customize.”
+        </div>
+        <div class="testimonial">
+            “Perfect for modern web projects.”
+        </div>
+    </div>
+</section>
+
+<section class="cta" id="contact">
+    <h2>Ready to Get Started?</h2>
+    <a href="#" class="btn">Start Now</a>
+</section>
+
+<footer>
+    <p>© 2026 TechProduct | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
